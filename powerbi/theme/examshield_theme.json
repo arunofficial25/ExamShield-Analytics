@@ -1,0 +1,16 @@
+{
+  "name": "ExamShield Analytics",
+  "dataColors": [
+    "#534AB7",
+    "#0F6E56",
+    "#D85A30",
+    "#BA7517",
+    "#185FA5",
+    "#993C1D",
+    "#9FE1CB",
+    "#AFA9EC"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2C2C2A",
+  "tableAccent": "#534AB7"
+}
